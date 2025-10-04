@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code + Art | Gerador de Arte Generativa</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+     Header 
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-code">code</span>
+                    <span class="logo-divider">+</span>
+                    <span class="logo-art">art</span>
+                </h1>
+                
+                <div class="header-controls">
+                    <button id="playPauseBtn" class="btn-icon" title="Play/Pause">
+                        <svg id="pauseIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="6" y="4" width="4" height="16"></rect>
+                            <rect x="14" y="4" width="4" height="16"></rect>
+                        </svg>
+                        <svg id="playIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                    </button>
+                    <button id="resetBtn" class="btn-icon" title="Reset">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+     Main Content 
+    <main class="main-content">
+        <div class="container">
+            <div class="grid">
+                 Canvas Area 
+                <div class="canvas-container">
+                    <canvas id="artCanvas"></canvas>
+                </div>
+
+                 Control Panel 
+                <aside class="sidebar">
+                    <div class="control-panel">
+                        <h3 class="panel-title">Controles</h3>
+                        
+                         Art Type 
+                        <div class="control-group">
+                            <label class="control-label">Padrão Visual</label>
+                            <div class="button-group">
+                                <button class="btn-pattern active" data-type="waves">Ondas</button>
+                                <button class="btn-pattern" data-type="particles">Partículas</button>
+                                <button class="btn-pattern" data-type="spiral">Espiral</button>
+                                <button class="btn-pattern" data-type="mesh">Malha 3D</button>
+                            </div>
+                        </div>
+
+                         Speed Control 
+                        <div class="control-group">
+                            <label class="control-label">
+                                Velocidade: <span id="speedValue">1.0</span>x
+                            </label>
+                            <input type="range" id="speedSlider" min="0.1" max="3" step="0.1" value="1" class="slider">
+                        </div>
+
+                         Color Scheme 
+                        <div class="control-group">
+                            <label class="control-label">Esquema de Cores</label>
+                            <div class="color-grid">
+                                <button class="btn-color active" data-scheme="rainbow">
+                                    <div class="color-preview rainbow"></div>
+                                    <span>Rainbow</span>
+                                </button>
+                                <button class="btn-color" data-scheme="neon">
+                                    <div class="color-preview neon"></div>
+                                    <span>Neon</span>
+                                </button>
+                                <button class="btn-color" data-scheme="sunset">
+                                    <div class="color-preview sunset"></div>
+                                    <span>Sunset</span>
+                                </button>
+                                <button class="btn-color" data-scheme="ocean">
+                                    <div class="color-preview ocean"></div>
+                                    <span>Ocean</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                     Info Card 
+                    <div class="info-card">
+                        <h3 class="info-title">Sobre o Projeto</h3>
+                        <p class="info-text">
+                            Um gerador de arte generativa criado com Node.js e Canvas API. 
+                            Explore diferentes padrões visuais e animações em tempo real.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Canvas API</span>
+                            <span class="tag">Generative Art</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2025 Code + Art • Projeto Node.js Criativo</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">GitHub</a>
+                    <a href="#" class="footer-link">Documentação</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+</html>
